@@ -9,6 +9,5 @@ An AI maintenance workflow that captures phone and WhatsApp enquiries. Automatic
 ### What I’m working on
 
 - Writing and understanding my own Python code.
-- Learning cloud infrastructure and deployment.
 - Building practical experience with APIs and integrations.
 
