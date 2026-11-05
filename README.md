@@ -1,6 +1,6 @@
 # Hi, I’m Josh 👋
 
-I work in B2B SaaS sales, I’m interested in understanding customer problems and building tools that help solve them. Alongside my role, I’m learning Python and AWS cloud fundamentals.
+I work in B2B SaaS sales, I’m interested in understanding customer problems and building tools that help solve them. Alongside my role, I’m learning Python
 
 ### What I’ve built
 
