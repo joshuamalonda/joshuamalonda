@@ -1,14 +1,18 @@
-I build GTM systems with AI: pipelines that turn messy public data into lists, CRM tasks and alerts for sales and customer teams. I started in B2B SaaS sales and taught myself how to code in 2025.
+Hi, I'm Josh 👋
 
-What I've built
+I started out in sales, cold calling and booking meetings for a B2B SaaS company. The part I enjoyed most was the research behind it: working out which companies needed us right now, and why.
 
-tam-data-pipeline: maps a whole B2B market from public data, with owners and verified emails
+Now I build GTM systems: pipelines that take messy public data and turn it into lists, CRM tasks and alerts that sales and customer teams can actually act on.
 
-crm-account-signals: turns public changes at customer accounts into HubSpot tasks and Slack alerts
+Things I've built:
 
-sales-job-prospecting-agent: sourced prospecting plans for SDR candidates
+tam-data-pipeline: maps every company in a B2B niche from public data, finds who runs each one and verifies their email
 
-letting-agency-maintenance-ai-agent: AI repair intake and SMS updates for letting agencies
+crm-account-signals: watches customer accounts in public data and tells the account team in HubSpot and Slack when one opens a new branch or gets a worse rating
 
-Working on: AI agents that run GTM work end to end.
+sales-job-prospecting-agent: built for people trying to land their first SDR job; it creates a prospecting plan for the company they're applying to, so they can show they can do the work
+
+letting-agency-maintenance-ai-agent: my first big build; it turns tenant repair calls into cases and keeps everyone updated by SMS
+
+Right now I'm learning to build AI agents that run GTM work from start to finish.
 
