@@ -12,7 +12,7 @@ sales-job-prospecting-agent: turns any SDR job posting into a ready to send pros
 
 crm-account-signals: watches public regulator data across customer accounts and creates a HubSpot task and Slack alert when one opens a new branch or gets a worse rating.
 
-tam-data-pipeline:maps every company in a B2B niche from public data, finds who runs each one and verifies their email, ready to drop into an outreach sequence.
+tam-data-pipeline: maps every company in a B2B niche from public data, finds who runs each one and verifies their email, ready to drop into an outreach sequence.
 
 
 Right now I'm learning to build AI agents that run GTM work from start to finish.
