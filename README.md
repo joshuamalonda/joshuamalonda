@@ -1,5 +1,3 @@
-Hi, I'm Josh
-
 I build GTM systems with AI: pipelines that turn messy public data into lists, CRM tasks and alerts for sales and customer teams. I started in B2B SaaS sales, taught myself Python in 2025, and now build with Claude Code.
 
 What I've built
