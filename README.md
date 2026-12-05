@@ -1,13 +1,13 @@
-# Hi, I’m Josh 👋
+Hi, I'm Josh
 
-I work in B2B SaaS sales, I’m interested in understanding customer problems and building tools that help solve them. Alongside my role, I’m learning Python
+I build GTM systems with AI: pipelines that turn messy public data into lists, CRM tasks and alerts for sales and customer teams. I started in B2B SaaS sales, taught myself Python in 2025, and now build with Claude Code.
 
-### What I’ve built
+What I've built
 
-An AI maintenance workflow that captures phone and WhatsApp enquiries. Automatically creates maintenance cases and sends SMS updates. I connected voice and messaging services through APIs and webhooks, using Telnyx, Eleven Labs, Meta Business Agent, Lovable and Supabase for the application.
+tam-data-pipeline: maps a whole B2B market from public data, with owners and verified emails
+crm-account-signals: turns public changes at customer accounts into HubSpot tasks and Slack alerts
+sales-job-prospecting-agent: sourced prospecting plans for SDR candidates
+letting-agency-maintenance-ai-agent: AI repair intake and SMS updates for letting agencies
 
-### What I’m working on
-
-- Writing and understanding my own Python code.
-- Building practical experience with APIs and integrations.
+Working on: AI agents that run GTM work end to end.
 
