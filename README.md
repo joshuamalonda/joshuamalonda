@@ -6,13 +6,14 @@ Now I build GTM systems: pipelines that take messy public data and turn it into 
 
 Things I've built:
 
-tam-data-pipeline: maps every company in a B2B niche from public data, finds who runs each one and verifies their email
+letting-agency-maintenance-ai-agent: an AI voice agent answers tenant repair calls, logs each one as a case matched to the right property, and keeps the tenant, landlord and contractor updated by SMS as staff move it through to fixed.
 
-crm-account-signals: watches customer accounts in public data and tells the account team in HubSpot and Slack when one opens a new branch or gets a worse rating
+sales-job-prospecting-agent: turns any SDR job posting into a ready to send prospecting plan for that company (who they sell to, 2–3 real target accounts with sourced trigger events, the right person to contact, and a cold email and call script) and finds the hiring manager's LinkedIn, so candidates can prove they can do the job before they get it.
 
-sales-job-prospecting-agent: built for people trying to land their first SDR job; it creates a prospecting plan for the company they're applying to, so they can show they can do the work
+crm-account-signals: watches public regulator data across customer accounts and creates a HubSpot task and Slack alert when one opens a new branch or gets a worse rating.
 
-letting-agency-maintenance-ai-agent: my first big build; it turns tenant repair calls into cases and keeps everyone updated by SMS
+tam-data-pipeline:maps every company in a B2B niche from public data, finds who runs each one and verifies their email, ready to drop into an outreach sequence.
+
 
 Right now I'm learning to build AI agents that run GTM work from start to finish.
 
