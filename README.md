@@ -1,4 +1,4 @@
-Hi, I'm Josh 👋
+# Hi, I'm Josh 👋
 
 I started out in sales, cold calling as an SDR at a tech startup. The part I enjoyed most was the research behind it working out which companies needed us right now, and why.
 
