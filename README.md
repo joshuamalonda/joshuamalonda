@@ -4,7 +4,7 @@ I started out in sales, cold calling as an SDR at a tech startup. The part I enj
 
 Now I build GTM systems, pipelines that take messy public data and turn it into lists, CRM tasks and alerts that sales and customer teams can actually act on.
 
-Things I've built:
+Some of the things I've built:
 
 sales-job-prospecting-agent: turns any SDR job posting into a ready to send prospecting plan for that company (who they sell to, 2–3 real target accounts with sourced trigger events, the right person to contact, and a cold email and call script) and finds the hiring manager's LinkedIn, so candidates can prove they can do the job before they get it.
 
